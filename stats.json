@@ -1,0 +1,33 @@
+{
+ "repo": "8-iraq-apis-for-agents-by-agentpopulation",
+ "title": "Iraq API endpoints",
+ "kind": "country",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 8,
+ "unique_urls": 8,
+ "services": 3,
+ "formats": {
+  "json": 8
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 5,
+  "Government & Open Data": 3
+ },
+ "tested_range": {
+  "min": "2026-12-17",
+  "max": "2026-12-19"
+ },
+ "selection_rule": "rows where `country` is `IQ` (the country code of the host, or the region the ArcGIS Online organisation gives for itself)",
+ "files": [
+  {
+   "name": "data/Iraq_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 8
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
